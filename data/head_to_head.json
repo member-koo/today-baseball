@@ -2,8 +2,8 @@
   "schema_version": 1,
   "season": 2026,
   "series": "regular",
-  "through_date": "2026-12-01",
-  "updated_at": "2026-12-01T06:46:58+09:00",
+  "through_date": "2026-12-02",
+  "updated_at": "2026-12-02T06:39:14+09:00",
   "source": "https://www.koreabaseball.com/Schedule/Schedule.aspx",
   "game_count": 720,
   "teams": {
